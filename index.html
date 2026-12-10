@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Link-only: search engines do not index this page. Delete this line to make it findable by name. -->
+  <meta name="robots" content="noindex">
+  <title>Dmitrii Plotnikov</title>
+  <meta name="description" content="Dmitrii Plotnikov, MSc student in Robotics at Skoltech: reliable autonomy for robots with learned components.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1d1d1f;
+      --muted: #5f6368;
+      --accent: #1a5fb4;
+      --rule: #e3e3e3;
+      --card: #f6f7f9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #16181c;
+        --text: #e8e8ea;
+        --muted: #a3a7ad;
+        --accent: #7fb0ff;
+        --rule: #2c3036;
+        --card: #1e2126;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    main { max-width: 860px; margin: 0 auto; padding: 48px 20px 64px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header { display: flex; gap: 32px; align-items: flex-start; }
+    header .intro { flex: 1; min-width: 0; }
+    header img.photo {
+      width: 170px; height: auto; border-radius: 12px; flex-shrink: 0;
+      border: 1px solid var(--rule);
+    }
+    h1 { font-size: 34px; line-height: 1.2; margin: 0 0 4px; font-weight: 650; }
+    .role { color: var(--muted); margin: 0 0 16px; }
+    p { margin: 0 0 10px; }
+    .links { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 16px 0 0; font-weight: 500; }
+    h2 {
+      font-size: 21px; margin: 40px 0 14px; padding-bottom: 6px;
+      border-bottom: 1px solid var(--rule); font-weight: 650;
+    }
+    /* video cards: a thumbnail that turns into the player on click */
+    .videos { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+    .vcard .frame {
+      position: relative; display: block; width: 100%; padding-top: 56.25%;
+      border-radius: 10px; overflow: hidden; background: #000; cursor: pointer;
+    }
+    .vcard .frame img, .vcard .frame iframe {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0;
+    }
+    .vcard .frame .play {
+      position: absolute; left: 50%; top: 50%; width: 54px; height: 38px; margin: -19px 0 0 -27px;
+      border-radius: 10px; background: rgba(0, 0, 0, .65);
+    }
+    .vcard .frame .play::after {
+      content: ""; position: absolute; left: 22px; top: 11px;
+      border-style: solid; border-width: 8px 0 8px 13px; border-color: transparent transparent transparent #fff;
+    }
+    .vcard .frame:hover .play { background: #c00; }
+    .vcard .vtitle { font-size: 15px; font-weight: 600; margin-top: 8px; line-height: 1.4; }
+    .vcard .vmeta { font-size: 14px; color: var(--muted); }
+    .pub { padding: 14px 16px; margin: 0 0 12px; background: var(--card); border-radius: 10px; }
+    .pub .title { font-weight: 600; }
+    .pub .authors, .pub .venue, .pub .mine { font-size: 15px; }
+    .pub .venue { color: var(--muted); }
+    .pub .venue b { color: var(--text); font-weight: 600; }
+    .pub .mine { margin-top: 4px; }
+    .note { color: var(--muted); font-size: 14.5px; }
+    ul { margin: 0; padding-left: 20px; }
+    li { margin: 0 0 6px; }
+    footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+    @media (max-width: 640px) {
+      main { padding-top: 28px; }
+      header { flex-direction: column-reverse; gap: 18px; }
+      header img.photo { width: 140px; }
+      h1 { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+<main>
+
+  <header>
+    <div class="intro">
+      <h1>Dmitrii Plotnikov</h1>
+      <p class="role">MSc student in Robotics · Skoltech, Moscow</p>
+      <p>Intelligent Space Robotics Lab, advisor Prof. Dzmitry Tsetserukou. Software lead of an autonomous delivery and patrol quadruped at Qubot.</p>
+      <p><b>Interests:</b> reliable autonomy for robots with learned components — run-time monitoring, failure reasoning, human-in-the-loop decisions.</p>
+      <p><b>Applying to PhD programs for Fall 2027.</b></p>
+      <div class="links">
+        <a href="mailto:dmitrii.plotnikov2@skoltech.ru">dmitrii.plotnikov2@skoltech.ru</a>
+        <a href="mailto:dima.ploticloud@gmail.com">dima.ploticloud@gmail.com</a>
+        <a href="Plotnikov_CV.pdf">CV</a>
+        <a href="https://scholar.google.com/citations?user=DK_dVWoAAAAJ">Google Scholar</a>
+      </div>
+    </div>
+    <img class="photo" src="photo.jpg" alt="Photo of Dmitrii Plotnikov">
+  </header>
+
+  <h2>Videos</h2>
+  <div class="videos">
+    <div class="vcard">
+      <a class="frame" href="https://youtu.be/sIogVIUWS0U" data-yt="sIogVIUWS0U" aria-label="Play: Field navigation of an autonomous quadruped">
+        <img src="https://i.ytimg.com/vi/sIogVIUWS0U/hq720.jpg" alt=""><span class="play"></span>
+      </a>
+      <div class="vtitle">Field navigation of an autonomous quadruped</div>
+      <div class="vmeta">Qubot · 2026</div>
+    </div>
+    <!-- To add a video, copy the block above and change the YouTube ID (3 places), the title and the line under it. -->
+  </div>
+
+  <h2>Publications</h2>
+  <p class="note">* equal contribution</p>
+
+  <div class="pub">
+    <div class="title"><a href="https://doi.org/10.1109/IROS61738.2026.11775920">VersualRL: Closed-Loop Verbal Reinforcement Learning with Visual Execution Feedback for Task-Level Robot Planning</a></div>
+    <div class="authors"><b>D. Plotnikov*</b>, I. Kolomiets*, D. Maliukov*, D. Kosenkov*, D. Zinniatullina, A. Trandofilov, G. Gazaryan, K. Bogatikov, T. Kozlov, M. Konenkov, M. Altamirano Cabrera, D. Tsetserukou</div>
+    <div class="venue"><b>IEEE/RSJ IROS 2026</b> · <a href="https://doi.org/10.1109/IROS61738.2026.11775920">paper</a> · <a href="https://arxiv.org/abs/2603.22169">arXiv</a></div>
+    <div class="mine">My part: idea and method, behaviour-tree execution layer, evaluation pipeline, experiments, writing.</div>
+  </div>
+
+  <div class="pub">
+    <div class="title"><a href="https://arxiv.org/abs/2611.24375">SearchDiffusion: Information-Guided Diffusion Planning for Object Search</a></div>
+    <div class="authors">S. Karaf, <b>D. Plotnikov</b>, A. Kotcov, D. Tsetserukou</div>
+    <div class="venue">Under review · <a href="https://arxiv.org/abs/2611.24375">arXiv</a></div>
+    <div class="mine">My part: transfer to a real quadruped without real-data fine-tuning, real-robot evaluation.</div>
+  </div>
+
+  <div class="pub">
+    <div class="title"><a href="https://arxiv.org/abs/2611.24155">BEV-Diffusion: Camera-Only Traversability Navigation with BEV Memory and Efficient Cross-Robot Adaptation</a></div>
+    <div class="authors">I. Zhura, T. Kozlov, <b>D. Plotnikov</b>, I. Valuev, M. Altamirano Cabrera, D. Tsetserukou</div>
+    <div class="venue">Under review · <a href="https://arxiv.org/abs/2611.24155">arXiv</a></div>
+    <div class="mine">My part: integration and tuning on a wheeled-legged quadruped, outdoor experiments, analysis of field logs.</div>
+  </div>
+
+  <div class="pub">
+    <div class="title"><a href="https://arxiv.org/abs/2609.21792">AcousticDiffusion: Semantically Conditioned Audio-Guided Diffusion Policy for Search-and-Rescue Assistance</a></div>
+    <div class="authors">I. Zhura*, D. Seyidov*, <b>D. Plotnikov</b>, H. Amjad, M. Altamirano Cabrera, D. Tsetserukou</div>
+    <div class="venue">Under review · <a href="https://arxiv.org/abs/2609.21792">arXiv</a></div>
+    <div class="mine">My part: transfer to a quadruped, data collection, real-robot trials, A* and RRT baselines.</div>
+  </div>
+
+  <div class="pub">
+    <div class="title"><a href="https://arxiv.org/abs/2609.31418">CognitiveReality: Robot-Agnostic Semantic Gaussian Mapping with an LLM Agent for Immersive Collaborative VR Teleoperation</a></div>
+    <div class="authors">T. Kozlov*, D. Maliukov*, A. Marchenko, <b>D. Plotnikov</b>, M. Altamirano Cabrera, D. Tsetserukou</div>
+    <div class="venue">Under review · <a href="https://arxiv.org/abs/2609.31418">arXiv</a></div>
+    <div class="mine">My part: robot side on two quadrupeds, from the agent's tool interface to networking and SLAM.</div>
+  </div>
+
+  <div class="pub">
+    <div class="title"><a href="https://arxiv.org/abs/2609.20624">SmellDiffusion: Diffusion-Based Quadruped Navigation with Olfactory Scene Graphs</a></div>
+    <div class="authors">F. Ogunwoye*, I. Zhura*, H. Amjad, T. Kozlov, D. Seyidov, <b>D. Plotnikov</b>, F. Fedorov, D. Tsetserukou</div>
+    <div class="venue">Under review · <a href="https://arxiv.org/abs/2609.20624">arXiv</a></div>
+    <div class="mine">My part: robot-side interface, gas-sensor integration, sim-to-real experiments.</div>
+  </div>
+
+  <div class="pub">
+    <div class="title"><a href="https://arxiv.org/abs/2609.13859">GaussAnything: Semantic Intent-Driven Refinement of Evolving Gaussian Scenes for Standalone VR</a></div>
+    <div class="authors">D. Maliukov*, T. Kozlov*, <b>D. Plotnikov</b>, M. Altamirano Cabrera, D. Tsetserukou</div>
+    <div class="venue">Preprint · <a href="https://arxiv.org/abs/2609.13859">arXiv</a></div>
+  </div>
+
+  <h2>Teaching and activities</h2>
+  <ul>
+    <li>Reinforcement Learning for Robotics: co-instructor, BMSTU Robotics Center, 2025</li>
+    <li>Unitree robot control workshop: co-instructor, ROS Russian Meetup 2025</li>
+    <li>Eurobot Russia 2026: 3rd place (PRO), team RESET, high-level control</li>
+  </ul>
+
+  <footer>Updated December 2026</footer>
+
+</main>
+<script>
+  // Replace a video thumbnail with the YouTube player when it is clicked.
+  document.querySelectorAll('.vcard a.frame').forEach(function (a) {
+    var img = a.querySelector('img');
+    img.addEventListener('error', function () {          // older videos have no 720p thumbnail
+      if (img.src.indexOf('hq720') !== -1) img.src = img.src.replace('hq720', 'hqdefault');
+    });
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var box = document.createElement('div');
+      box.className = 'frame';
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.yt + '?autoplay=1&rel=0';
+      f.title = a.getAttribute('aria-label');
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      box.appendChild(f);
+      a.replaceWith(box);
+    });
+  });
+</script>
+<!-- Visit statistics: GoatCounter (no cookies); dashboard at https://k2mg5hf8.goatcounter.com -->
+<script data-goatcounter="https://k2mg5hf8.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
